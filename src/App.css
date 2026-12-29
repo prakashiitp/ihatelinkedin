@@ -177,6 +177,17 @@ select:focus-visible {
     border-color: var(--accent);
 }
 
+.brand-logo {
+    width: 36px;
+    height: 36px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.brand {
+    gap: 10px;
+}
+
 .nav-status,
 .nav-version,
 .card-top,

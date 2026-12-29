@@ -322,7 +322,11 @@ function App() {
             reset()
           }}
         >
-          <span className="brand-icon">ih.</span>
+          <img
+            src="/favicon.svg"
+            alt="ihatelinkedin"
+            className="brand-logo"
+          />
           <span>ihatelinkedin</span>
         </a>
 
